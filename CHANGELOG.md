@@ -11,6 +11,13 @@ Find changes for the upcoming release in the project's [changelog.d directory](h
 
 <!-- scriv-insert-here -->
 
+<a id='changelog-4.0.0'></a>
+## 4.0.0 (2026-12-07)
+
+### Backwards-incompatible changes
+
+- Use HTTPX2 instead of HTTPX in the Repertoire client. Callers that pass in an existing client must now pass in an HTTPX2 client, and tests that mock out the Repertoire results must now use pytest-httpx2 and its `httpx2_mock` fixture instead of using the `respx_mock` fixture directly. See the [testing documentation](https://repertoire.lsst.io/user-guide/testing.html) for more details.
+
 <a id='changelog-3.1.0'></a>
 ## 3.1.0 (2026-10-20)
 
