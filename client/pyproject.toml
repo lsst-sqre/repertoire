@@ -27,7 +27,7 @@ dependencies = [
     "jinja2>=3,<4",
     "pydantic>=2.10,<3",
     "pydantic-settings>=2.6,<3",
-    "safir>=16,<17",
+    "safir>=16,<18",
     "structlog>=25",
 ]
 dynamic = ["version"]

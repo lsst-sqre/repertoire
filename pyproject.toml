@@ -187,6 +187,7 @@ required-environments = [
 ]
 
 [tool.uv.sources]
+safir = { git = "https://github.com/lsst-sqre/safir", branch = "tickets/DM-57358" }
 rubin-repertoire = { workspace = true }
 
 [tool.uv.workspace]
